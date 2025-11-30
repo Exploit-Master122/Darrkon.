@@ -15,6 +15,11 @@ Check out these screenshots from the discord servers of what I wrote and the nex
 
 A MUCH BETTER VERSION OF DARRKON THAT WILL BE TRULY INDESCRIBABLE COMING SOON!!
 
+The discord server is a bit dead, there are chat revives once in a while.
+But join if you'd like...
+
+[Join Darrkon](https://discord.gg/gyrnhBczd4)
+
 
 
 
