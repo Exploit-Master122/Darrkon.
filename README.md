@@ -5,7 +5,7 @@ This was the point. The goal was a clean, beautiful proxy chock-full of games, t
 But it is never that simple. Web development is extremely difficult. Even if you add a hell of a lot of CSS it's never that good.
 It takes time, imagination, creativity, writing... it's pretty much fashion design.
 
-There is still an extremly fucking high chance that Darrkon WebOS v12 will get delayed for the release of February (Ur My valentine uwu) HELL NOW or even April (April fools, get your IP Leaked lil' kid)
+There is still an extremly fucking high chance that Darrkon WebOS v12 will get delayed for the release of February (Ur My valentine uwu) HELL NO lol or even April (April fools, get your IP Leaked lil' kid)
 "Drink too much, wanna kms, self love, gotta trust me, (Tryna Love Me)" - Metro Boomin' (I don't listen to him much)
 
 I just want to blatantly copy ChromeOS and Blockaway and Space Proxy SO MUCH and make it ***1000X BETTER***, I WANT IT SO FUC*ING BAD I'M GOING TO K!LL SOMEONE
