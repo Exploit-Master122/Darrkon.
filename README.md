@@ -8,6 +8,8 @@ It takes time, imagination, creativity, writing... it's pretty much fashion desi
 There is still an extremly fucking high chance that Darrkon WebOS v12 will get delayed for the release of February (Ur My valentine uwu) HELL NO lol or even April (April fools, get your IP Leaked lil' kid)
 "Drink too much, wanna kms, self love, gotta trust me, (Tryna Love Me)" - Metro Boomin' (I don't listen to him much)
 
+The main probablility is that It will come in late August and it's clear as day that it's coming somewhere after 3/1/26
+
 I just want to blatantly copy ChromeOS and Blockaway and Space Proxy SO MUCH and make it ***1000X BETTER***, I WANT IT SO FUC*ING BAD I'M GOING TO K!LL SOMEONE
 But nope. That's not how it works...
 
