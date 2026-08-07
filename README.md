@@ -15,7 +15,6 @@ So... I made my way through v1 to v12. In a year. From being 12 to 13. Working o
 Working for the greater good. For web freedom.
 
 Check out these screenshots from the discord servers of what I wrote and the next update...
-- [It has to be done!!](https://files.catbox.moe/lesaz1.png)
 - [What my best friend said right after](https://files.catbox.moe/lz93oo.png)
 
 A MUCH BETTER VERSION OF DARRKON THAT WILL BE TRULY INDESCRIBABLE COMING SOON!!
